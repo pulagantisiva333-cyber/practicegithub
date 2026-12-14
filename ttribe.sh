@@ -11,3 +11,8 @@ X=A+B
 
 Y=A-b
 
+
+#Percentage
+
+H= J%N
+
