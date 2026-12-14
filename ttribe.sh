@@ -7,4 +7,7 @@
 
 X=A+B
 
+#This is substraction
+
+Y=A-b
 
